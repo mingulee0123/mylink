@@ -10,8 +10,8 @@ export default function Home() {
         </div>
         <div className="flex flex-col items-center gap-2">
           <h1 className="text-2xl font-bold tracking-tight">이민구</h1>
-          <p className="text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
-            안녕하세요! 바이브 코딩을 배우고 있는 대학생입니다.
+          <p className="break-keep text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
+            안녕하세요! AI와 함께 아이디어를 웹 서비스로 만드는 개발자입니다.
           </p>
         </div>
       </section>
