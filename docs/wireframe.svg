@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 500" width="780" height="500" font-family="sans-serif" text-anchor="middle" fill="#222">
+<rect width="780" height="500" fill="#fff"/>
+<text x="135" y="30" font-size="14" fill="#222">① 기본 화면</text>
+<rect x="20" y="45" width="230" height="435" rx="16" fill="none" stroke="#888"/>
+<circle cx="135" cy="105" r="36" fill="#eee" stroke="#888" stroke-dasharray="4 3"/>
+<text x="135" y="110" font-size="12" fill="#666">사진</text>
+<text x="135" y="170" font-size="16" fill="#222">표시명</text>
+<text x="135" y="192" font-size="13" fill="#666">한 줄 소개 (최대 80자)</text>
+<rect x="36" y="215" width="198" height="44" rx="8" fill="none" stroke="#888"/>
+<text x="135" y="242" font-size="14" fill="#222">링크 제목 1</text>
+<rect x="36" y="271" width="198" height="44" rx="8" fill="none" stroke="#888"/>
+<text x="135" y="298" font-size="14" fill="#222">링크 제목 2</text>
+<rect x="36" y="327" width="198" height="44" rx="8" fill="none" stroke="#888"/>
+<text x="135" y="354" font-size="14" fill="#222">링크 제목 3</text>
+<rect x="36" y="383" width="198" height="44" rx="8" fill="none" stroke="#888"/>
+<text x="135" y="410" font-size="14" fill="#222">링크 제목 4</text>
+<text x="390" y="30" font-size="14" fill="#222">② 링크가 없을 때</text>
+<rect x="275" y="45" width="230" height="435" rx="16" fill="none" stroke="#888"/>
+<circle cx="390" cy="105" r="36" fill="#eee" stroke="#888" stroke-dasharray="4 3"/>
+<text x="390" y="110" font-size="12" fill="#666">사진</text>
+<text x="390" y="170" font-size="16" fill="#222">표시명</text>
+<text x="390" y="192" font-size="13" fill="#666">한 줄 소개</text>
+<rect x="291" y="220" width="198" height="90" rx="8" fill="none" stroke="#888" stroke-dasharray="4 3"/>
+<text x="390" y="270" font-size="13" fill="#666">아직 등록된 링크가 없어요</text>
+<text x="645" y="30" font-size="14" fill="#222">③ 없는 페이지</text>
+<rect x="530" y="45" width="230" height="435" rx="16" fill="none" stroke="#888"/>
+<circle cx="645" cy="190" r="14" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="645" y="195" font-size="15" fill="#222">?</text>
+<text x="645" y="240" font-size="16" fill="#222">존재하지 않는 페이지</text>
+<text x="645" y="263" font-size="13" fill="#666">주소를 다시 확인해 주세요</text>
+<rect x="546" y="290" width="198" height="44" rx="8" fill="none" stroke="#888"/>
+<text x="645" y="317" font-size="14" fill="#222">시작 화면으로 가기</text>
+</svg>
