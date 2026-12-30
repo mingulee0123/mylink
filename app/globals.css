@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --page: #8ecbff;
+  --page-ink: #000000;
+  --shadow: #000000;
+  --line: 4px;
+  --lift: 8px;
+}
+
+/* 휴대폰: 테두리와 그림자를 가볍게 */
+@media (max-width: 639px) {
+  :root {
+    --line: 3px;
+    --lift: 5px;
+  }
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-page: var(--page);
+  --color-page-ink: var(--page-ink);
+  --color-sun: #ffd23f;
+  --color-tomato: #ff6b4a;
+  --color-mint: #3ddc84;
+  --font-sans: var(--font-geist-sans), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-display: var(--font-black-han), "Malgun Gothic", sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --page: #1d1b26;
+    --page-ink: #ffffff;
+    --shadow: #ffffff;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page);
+  color: var(--page-ink);
+  font-family: var(--font-geist-sans), "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+/* 굵은 테두리와 번지지 않는 그림자: 모든 블록의 공통 스타일 */
+@utility brutal {
+  border: var(--line) solid #000;
+  box-shadow: var(--lift) var(--lift) 0 var(--shadow);
+  color: #000;
+}
+
+/* 누르면 그림자 쪽으로 눌리는 링크 블록 */
+@utility brutal-press {
+  transition: transform 120ms, box-shadow 120ms;
+
+  &:hover {
+    transform: translate(calc(var(--lift) / 2), calc(var(--lift) / 2));
+    box-shadow: calc(var(--lift) / 2) calc(var(--lift) / 2) 0 var(--shadow);
+  }
+
+  &:active {
+    transform: translate(var(--lift), var(--lift));
+    box-shadow: 0 0 0 var(--shadow);
+  }
+
+  &:focus-visible {
+    outline: 4px solid var(--page-ink);
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
 }
