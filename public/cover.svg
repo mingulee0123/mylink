@@ -1,26 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" preserveAspectRatio="xMaxYMid slice">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#9fd3cf"/>
-      <stop offset=".55" stop-color="#fbe3bd"/>
-      <stop offset="1" stop-color="#f7b58c"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b8bd0"/><stop offset=".55" stop-color="#acace7"/><stop offset="1" stop-color="#dcdcf8"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef4fa"/><stop offset=".5" stop-color="#9fbee7"/><stop offset="1" stop-color="#60619c"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8ca5"/><stop offset="1" stop-color="#123c4a"/></linearGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#60619c" opacity=".45"/></pattern>
   </defs>
-  <rect width="800" height="800" fill="url(#sky)"/>
-  <circle cx="560" cy="330" r="78" fill="#fff4d8"/>
-  <g fill="#fff" opacity=".75">
-    <rect x="90" y="250" width="170" height="26" rx="13"/>
-    <rect x="140" y="226" width="90" height="26" rx="13"/>
-    <rect x="610" y="210" width="130" height="22" rx="11"/>
-    <rect x="640" y="190" width="66" height="22" rx="11"/>
+  <rect width="800" height="260" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".28"><path d="M0 40 H800 V46 H0Z M0 92 H620 V95 H0Z M120 150 H800 V158 H120Z M0 206 H700 V209 H0Z"/></g>
+  <path d="M380 0 H800 V260 H250Z" fill="url(#dots)"/>
+  <ellipse cx="622" cy="232" rx="160" ry="14" fill="#21242e" opacity=".35"/>
+  <g stroke="#21242e" stroke-width="4" stroke-linejoin="round">
+    <path d="M522 34 H722 L734 46 V178 H510 V46Z" fill="url(#metal)"/>
+    <rect x="528" y="50" width="188" height="112" fill="url(#glass)"/>
+    <path d="M494 180 H750 L776 222 L768 232 H476 L468 222Z" fill="url(#metal)"/>
   </g>
-  <path d="M0 430 Q120 340 260 410 T520 390 T800 400 V800 H0Z" fill="#7fb5a3"/>
-  <path d="M0 500 Q180 410 380 480 T800 450 V800 H0Z" fill="#4c8f7c"/>
-  <path d="M0 580 Q220 490 440 560 T800 540 V800 H0Z" fill="#2c6a5b"/>
-  <path d="M0 670 Q240 600 480 660 T800 640 V800 H0Z" fill="#17463d"/>
-  <g fill="#17463d">
-    <path d="M110 640 l34 -92 l34 92z"/>
-    <path d="M165 650 l26 -70 l26 70z"/>
-    <path d="M640 655 l32 -88 l32 88z"/>
-  </g>
+  <g fill="none" stroke="#7fe0ee" stroke-width="3" opacity=".6"><path d="M528 74 H566 L580 88 V120 M716 140 H684 L670 126 V96 M560 162 V142 L574 134 M690 50 V68 L676 78"/></g>
+  <g fill="#7fe0ee"><circle cx="580" cy="122" r="4"/><circle cx="670" cy="94" r="4"/><circle cx="576" cy="133" r="4"/><circle cx="675" cy="79" r="4"/></g>
+  <path d="M608 88 L594 106 L608 124 M636 88 L650 106 L636 124" fill="none" stroke="#fff" stroke-width="7"/>
+  <path d="M530 58 H600 L560 110 H530Z" fill="#fff" opacity=".14"/>
+  <g stroke="#21242e" stroke-width="2" fill="#dedede"><path d="M506 190 H738 L742 197 H502Z M498 203 H746 L750 210 H494Z"/><path d="M584 216 H660 L664 226 H580Z" fill="#c0d5e6"/></g>
 </svg>
